@@ -3,7 +3,7 @@ Welcome to the mon-projet-angular wiki!
 ## Databinding
 la communication entre votre code TypeScript et le template HTML
 
-**String interpolation & property binding **
+**String interpolation & property binding**
 
 les informations venant de votre code qui doivent être affichées dans le navigateur, les informations que votre code a calculé ou récupéré sur un serveur.
 
